@@ -1,0 +1,14 @@
+{
+  "opened": {
+    "dialogZ": "50",
+    "topHref": "/test/brush-refinement/preview/pressure-about",
+    "focus": "메뉴 닫기"
+  },
+  "tab": "OU9999 home",
+  "shiftTab": "/tags/replicate",
+  "escaped": {
+    "dialog": false,
+    "focus": "메뉴 열기"
+  },
+  "aboutNavigation": "http://localhost:3210/test/brush-refinement/preview/pressure-about?motion=on&replay=51"
+}

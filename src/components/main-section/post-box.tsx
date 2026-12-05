@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Tag } from "../common/tag-link";
 import { hoverMineralTextGradient } from "../common/styles";
 import { formatDateToString } from "@/utils/date-util";
 import { cn } from "@/utils/tailwind-util";
@@ -31,40 +32,34 @@ const PostBox = ({
   const postHref = getLocalizedPath(locale, `/p/${slug}`);
 
   return (
-    <article className="w-full flex flex-col">
+    <article className="flex w-full flex-col">
       <Link
         href={postHref}
-        className="relative block aspect-[16/9] w-full overflow-hidden rounded-lg border-1 border-google-paper/16 bg-mineral-frame shadow-[0_18px_60px_rgb(0_0_0/0.32)] transition duration-200 hover:-translate-y-1 hover:border-google-paper/32 hover:shadow-[0_22px_70px_rgb(0_0_0/0.42)]"
+        className="relative block aspect-[16/9] w-full overflow-hidden rounded-[2px] border border-google-paper/12 bg-mineral-frame transition-colors duration-200 hover:border-google-paper/24"
       >
         <ImageWithPlaceholderHeader alt={title} img={thumbnail} />
-        <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-mineral-soot/24 via-transparent to-mineral-bone/5" />
       </Link>
-      <div className="mt-7 w-full">
-        <Link href={postHref}>
-          <p
-            className={cn(
-              "inline cursor-pointer text-2xl font-normal leading-tight text-google-paper sm:text-[32px] sm:leading-[35px]",
-              hoverMineralTextGradient
-            )}
-          >
-            {title}
-          </p>
+      <h3
+        className="mt-5 w-full break-keep font-sans text-[24px] font-normal leading-[34px] text-google-paper [overflow-wrap:anywhere] md:text-[26px] md:leading-[36px]"
+      >
+        <Link href={postHref} className={cn("block", hoverMineralTextGradient)}>
+          {title}
         </Link>
-      </div>
-      <div className="mt-4 w-full text-sm text-google-muted md:text-base">
+      </h3>
+      <div className="mt-3 w-full font-sans text-sm leading-[22px] text-google-muted">
         <p>{formatDateToString(date, locale)}</p>
       </div>
-      <div className="mt-2 w-full text-sm text-google-paper/72 md:text-base">
+      <div className="mt-2 w-full font-sans text-sm leading-[22px] text-google-paper/72">
         <p>{description}</p>
       </div>
-      <div className="mt-5 flex w-full flex-wrap gap-2">
+      <div className="mt-3 flex w-full flex-wrap gap-x-3 gap-y-2">
         {tags.map((tag) => (
-          <span
+          <Tag
             key={tag}
-            className="rounded-full border border-google-paper/24 px-3 py-1.5 font-mono text-base uppercase leading-none text-google-paper"
-          >
-            {tag}
-          </span>
+            tag={tag}
+            locale={locale}
+            variant="paper"
+          />
         ))}
       </div>
     </article>

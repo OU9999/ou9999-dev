@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import { motion } from "motion/react";
 import { editorialEase } from "@/constant/motion-preset";
 
@@ -14,6 +14,7 @@ interface AboutCopyMotionProps {
   statementLines: AboutCopySegment[];
   meaningLine1: string;
   meaningLine2: AboutCopySegment;
+  underlines?: ReactNode[];
 }
 
 interface AboutCopyLineProps {
@@ -25,6 +26,7 @@ interface AboutHighlightedTextProps {
   children: ReactNode;
   timing: AboutMotionTiming;
   testId: string;
+  underline?: ReactNode;
 }
 
 interface AboutMotionTiming {
@@ -32,35 +34,16 @@ interface AboutMotionTiming {
   duration: number;
 }
 
-interface AboutResponsiveTimings {
+const underlineTimings: {
   statementUnderlines: AboutMotionTiming[];
   meaningUnderline: AboutMotionTiming;
-}
-
-const desktopTimings: AboutResponsiveTimings = {
+} = {
   statementUnderlines: [
-    { delay: 0.28, duration: 0.42 },
-    { delay: 0.37, duration: 0.42 },
-    { delay: 0.46, duration: 0.42 },
+    { delay: 0.2, duration: 0.38 },
+    { delay: 0.34, duration: 0.38 },
+    { delay: 0.48, duration: 0.38 },
   ],
-  meaningUnderline: { delay: 1, duration: 0.4 },
-};
-
-const mobileTimings: AboutResponsiveTimings = {
-  statementUnderlines: [
-    { delay: 0.18, duration: 0.32 },
-    { delay: 0.24, duration: 0.32 },
-    { delay: 0.3, duration: 0.32 },
-  ],
-  meaningUnderline: { delay: 0.63, duration: 0.32 },
-};
-
-const getInitialIsDesktop = () => {
-  if (typeof window === "undefined") {
-    return false;
-  }
-
-  return window.matchMedia("(min-width: 768px)").matches;
+  meaningUnderline: { delay: 0.78, duration: 0.38 },
 };
 
 const aboutUnderlinePreset = {
@@ -79,7 +62,10 @@ const aboutUnderlinePreset = {
 
 const AboutCopyLine = ({ children, testId }: AboutCopyLineProps) => {
   return (
-    <p className="whitespace-nowrap" data-testid={testId}>
+    <p
+      className="min-w-0 break-keep [overflow-wrap:anywhere]"
+      data-testid={testId}
+    >
       {children}
     </p>
   );
@@ -89,19 +75,20 @@ const AboutHighlightedText = ({
   children,
   timing,
   testId,
+  underline,
 }: AboutHighlightedTextProps) => {
   return (
     <span className="relative inline-block">
       {children}
-      <motion.span
+      {underline ?? <motion.span
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-0.5 left-0 h-[3px] w-full bg-google-paper opacity-72 [mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [mask-position:center] [mask-repeat:no-repeat] [mask-size:100%_100%] motion-reduce:![clip-path:inset(0%)] [-webkit-mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [-webkit-mask-position:center] [-webkit-mask-repeat:no-repeat] [-webkit-mask-size:100%_100%]"
+        className="pointer-events-none absolute bottom-[-1px] left-0 h-[3px] w-full bg-google-paper/68 [mask-image:url('/imgs/about/about-brush-underline-v1.webp')] [mask-position:center] [mask-repeat:no-repeat] [mask-size:100%_100%] motion-reduce:![clip-path:inset(0%)] [-webkit-mask-image:url('/imgs/about/about-brush-underline-v1.webp')] [-webkit-mask-position:center] [-webkit-mask-repeat:no-repeat] [-webkit-mask-size:100%_100%]"
         custom={timing}
         data-testid={testId}
         initial="hidden"
         animate="visible"
         variants={aboutUnderlinePreset}
-      />
+      />}
     </span>
   );
 };
@@ -110,10 +97,8 @@ const AboutCopyMotion = ({
   statementLines,
   meaningLine1,
   meaningLine2,
+  underlines,
 }: AboutCopyMotionProps) => {
-  const [isDesktop] = useState(getInitialIsDesktop);
-  const timings = isDesktop ? desktopTimings : mobileTimings;
-
   return (
     <div
       className="font-sans text-lg font-normal leading-[34px] text-google-paper/92 md:text-2xl md:leading-10"
@@ -127,8 +112,9 @@ const AboutCopyMotion = ({
           >
             {line.prefix}
             <AboutHighlightedText
-              timing={timings.statementUnderlines[index]}
+              timing={underlineTimings.statementUnderlines[index]}
               testId={`about-underline-statement-${index + 1}`}
+              underline={underlines?.[index]}
             >
               {line.highlight}
             </AboutHighlightedText>
@@ -144,8 +130,9 @@ const AboutCopyMotion = ({
         <AboutCopyLine testId="about-copy-meaning-2">
           {meaningLine2.prefix}
           <AboutHighlightedText
-            timing={timings.meaningUnderline}
+            timing={underlineTimings.meaningUnderline}
             testId="about-underline-meaning-2"
+            underline={underlines?.[3]}
           >
             {meaningLine2.highlight}
           </AboutHighlightedText>

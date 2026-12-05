@@ -1,0 +1,571 @@
+{
+  "results": [
+    {
+      "variant": "current",
+      "view": "home",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 136,
+        "width": 272,
+        "height": 52,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "48px",
+        "line": "52px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "current",
+      "view": "about",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "About",
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "16px",
+        "line": "24px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 0,
+      "brushes": [],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "current",
+      "view": "reading",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "겁쟁이의 용기",
+        "x": 24,
+        "y": 180,
+        "width": 272,
+        "height": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "32px",
+        "line": "42px",
+        "opacity": "1"
+      },
+      "bodyWidth": 272,
+      "articleCount": 1,
+      "brushes": [],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 136,
+        "width": 272,
+        "height": 52,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "48px",
+        "line": "52px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "pressure",
+      "view": "about",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "About",
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "16px",
+        "line": "24px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 0,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "about-vertical",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "pressure",
+      "view": "reading",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "겁쟁이의 용기",
+        "x": 24,
+        "y": 180,
+        "width": 272,
+        "height": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "32px",
+        "line": "42px",
+        "opacity": "1"
+      },
+      "bodyWidth": 272,
+      "articleCount": 1,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 136,
+        "width": 272,
+        "height": 52,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "48px",
+        "line": "52px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "afterstroke",
+      "view": "about",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "About",
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "16px",
+        "line": "24px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 0,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "about-vertical",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        },
+        {
+          "slot": "underline",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "afterstroke",
+      "view": "reading",
+      "width": 320,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "겁쟁이의 용기",
+        "x": 24,
+        "y": 180,
+        "width": 272,
+        "height": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "32px",
+        "line": "42px",
+        "opacity": "1"
+      },
+      "bodyWidth": 272,
+      "articleCount": 1,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "current",
+      "view": "home",
+      "width": 768,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 168,
+        "width": 720,
+        "height": 70,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "64px",
+        "line": "70px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 768,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 168,
+        "width": 720,
+        "height": 70,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "64px",
+        "line": "70px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 768,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 168,
+        "width": 720,
+        "height": 70,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "64px",
+        "line": "70px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "current",
+      "view": "home",
+      "width": 1440,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "72px",
+        "line": "80px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 1440,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "72px",
+        "line": "80px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 1440,
+      "documentOverflow": 0,
+      "previewOverflow": 0,
+      "h1": {
+        "text": "Hindsight",
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "72px",
+        "line": "80px",
+        "opacity": "1"
+      },
+      "bodyWidth": null,
+      "articleCount": 7,
+      "brushes": [
+        {
+          "slot": "header-frame",
+          "status": "ready"
+        },
+        {
+          "slot": "selection",
+          "status": "ready"
+        },
+        {
+          "slot": "home",
+          "status": "ready"
+        }
+      ],
+      "animatedBrushPaths": 0
+    }
+  ],
+  "failures": [],
+  "geometry": [
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "pressure",
+      "view": "about",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "pressure",
+      "view": "reading",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "afterstroke",
+      "view": "about",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "afterstroke",
+      "view": "reading",
+      "width": 320,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 768,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 768,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "pressure",
+      "view": "home",
+      "width": 1440,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "width": 1440,
+      "sameHeading": true,
+      "sameBodyWidth": true,
+      "sameArticleCount": true
+    }
+  ]
+}

@@ -52,5 +52,8 @@
   },
   "NotFound": {
     "home": "GO HOME"
+  },
+  "Comments": {
+    "heading": "댓글"
   }
 }

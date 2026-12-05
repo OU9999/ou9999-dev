@@ -50,9 +50,14 @@ const config = {
         sans: ["var(--font-maru-buri)", "serif"],
         serif: ["var(--font-maru-buri)", "serif"],
         mono: [
-          "var(--font-cormorant-garamond)",
-          "var(--font-maru-buri)",
-          "serif",
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Monaco",
+          "Consolas",
+          "Liberation Mono",
+          "Courier New",
+          "monospace",
         ],
         brand: [
           "var(--font-cormorant-garamond)",

@@ -1,22 +1,10 @@
 const headerNavLinkClassName =
-  "group relative inline-flex h-10 min-w-10 items-center justify-center px-1 pb-1 pt-2 outline-none";
+  "group relative inline-flex min-h-11 min-w-11 items-center justify-center px-1 py-2 outline-none focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-google-paper";
 
 const headerNavTextClassName =
-  "relative z-10 translate-y-px font-brand text-xl font-normal leading-none text-google-paper transition-colors duration-200 group-hover:text-white group-focus-visible:text-white";
-
-const headerNavBrushUnderlineClassName =
-  "pointer-events-none absolute -bottom-2 left-1/2 h-[10px] w-[118%] -translate-x-1/2 bg-white opacity-0 transition-opacity duration-200 [mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [mask-position:center] [mask-repeat:no-repeat] [mask-size:100%_100%] [-webkit-mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [-webkit-mask-position:center] [-webkit-mask-repeat:no-repeat] [-webkit-mask-size:100%_100%] group-hover:opacity-90 group-focus-visible:opacity-90 md:-bottom-3 md:h-3";
-
-const headerNavActiveBrushUnderlineClassName =
-  "opacity-72 group-hover:opacity-0 group-focus-visible:opacity-0";
-
-const headerNavActiveBrushHighlightClassName =
-  "pointer-events-none absolute -bottom-2 left-1/2 h-[10px] w-[118%] -translate-x-1/2 bg-white opacity-0 transition-opacity duration-200 [mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [mask-position:center] [mask-repeat:no-repeat] [mask-size:100%_100%] [-webkit-mask-image:url('/imgs/header/home-brush-hard-chalk-steel-v1.png')] [-webkit-mask-position:center] [-webkit-mask-repeat:no-repeat] [-webkit-mask-size:100%_100%] group-hover:opacity-90 group-focus-visible:opacity-90 md:-bottom-3 md:h-3";
+  "relative z-10 font-brand text-xl font-normal leading-7 text-google-paper transition-colors duration-200 group-hover:text-white group-focus-visible:text-white";
 
 export {
-  headerNavActiveBrushHighlightClassName,
-  headerNavActiveBrushUnderlineClassName,
-  headerNavBrushUnderlineClassName,
   headerNavLinkClassName,
   headerNavTextClassName,
 };

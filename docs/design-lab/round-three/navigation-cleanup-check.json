@@ -1,0 +1,20 @@
+{
+  "exit": {
+    "sameDocument": true,
+    "url": "/",
+    "inert": 0,
+    "bodyLocked": false,
+    "active": [
+      "Home"
+    ],
+    "headerVisible": "visible"
+  },
+  "about": {
+    "sameDocument": true,
+    "active": [
+      "About"
+    ],
+    "inert": 0,
+    "bodyLocked": false
+  }
+}
