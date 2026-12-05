@@ -1,0 +1,36 @@
+{
+  "initial": "0",
+  "progress": "19",
+  "progressRect": {
+    "x": 370,
+    "y": 366,
+    "width": 4,
+    "height": 112,
+    "top": 366,
+    "right": 374,
+    "bottom": 478,
+    "left": 370
+  },
+  "paintRect": {
+    "x": 370,
+    "y": 366,
+    "width": 4,
+    "height": 112,
+    "top": 366,
+    "right": 374,
+    "bottom": 478,
+    "left": 370
+  },
+  "proseRect": {
+    "x": 24,
+    "y": -251.625,
+    "width": 342,
+    "height": 4147.125,
+    "top": -251.625,
+    "right": 366,
+    "bottom": 3895.5,
+    "left": 24
+  },
+  "scroll": 820,
+  "overflow": 0
+}

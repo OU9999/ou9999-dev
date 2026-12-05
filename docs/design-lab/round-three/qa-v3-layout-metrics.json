@@ -1,0 +1,1294 @@
+[
+  {
+    "view": "home",
+    "variant": "current",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nHindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "top": 168,
+        "right": 1380,
+        "bottom": 248,
+        "left": 60
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "72px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 2062.4765625,
+      "width": 1440,
+      "height": 210,
+      "top": 2062.4765625,
+      "right": 1440,
+      "bottom": 2272.4765625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 235.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 763.4921875,
+      "left": 60
+    },
+    "article": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 427.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 955.4921875,
+      "left": 60
+    },
+    "paint": [],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "about",
+    "variant": "current",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 180,
+        "y": 208,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 208,
+        "right": 251.3359375,
+        "bottom": 232,
+        "left": 180
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 821.1328125,
+      "width": 1440,
+      "height": 210,
+      "top": 821.1328125,
+      "right": 1440,
+      "bottom": 1031.1328125,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 484,
+      "y": 208,
+      "width": 540,
+      "height": 240,
+      "top": 208,
+      "right": 1024,
+      "bottom": 448,
+      "left": 484
+    },
+    "paint": [],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "reading",
+    "variant": "current",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nessay\n겁쟁이의 용기\nOU9999\n·\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 232,
+        "y": 208,
+        "width": 900,
+        "height": 56,
+        "top": 208,
+        "right": 1132,
+        "bottom": 264,
+        "left": 232
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "44px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 5397,
+      "width": 1440,
+      "height": 210,
+      "top": 5397,
+      "right": 1440,
+      "bottom": 5607,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 112,
+      "width": 1440,
+      "height": 5050,
+      "top": 112,
+      "right": 1440,
+      "bottom": 5162,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 408,
+      "y": 1089,
+      "width": 624,
+      "height": 42,
+      "top": 1089,
+      "right": 1032,
+      "bottom": 1131,
+      "left": 408
+    },
+    "paint": [],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "home",
+    "variant": "pressure",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nHindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "top": 168,
+        "right": 1380,
+        "bottom": 248,
+        "left": 60
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "72px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 2062.4765625,
+      "width": 1440,
+      "height": 210,
+      "top": 2062.4765625,
+      "right": 1440,
+      "bottom": 2272.4765625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 235.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 763.4921875,
+      "left": 60
+    },
+    "article": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 427.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 955.4921875,
+      "left": 60
+    },
+    "paint": [
+      "/imgs/brush-refinement/pressure-lift-v3.webp"
+    ],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "about",
+    "variant": "pressure",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 180,
+        "y": 208,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 208,
+        "right": 251.3359375,
+        "bottom": 232,
+        "left": 180
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 821.1328125,
+      "width": 1440,
+      "height": 210,
+      "top": 821.1328125,
+      "right": 1440,
+      "bottom": 1031.1328125,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 484,
+      "y": 208,
+      "width": 540,
+      "height": 240,
+      "top": 208,
+      "right": 1024,
+      "bottom": 448,
+      "left": 484
+    },
+    "paint": [
+      "/imgs/brush-refinement/pressure-lift-v3.webp"
+    ],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "reading",
+    "variant": "pressure",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nessay\n겁쟁이의 용기\nOU9999\n·\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 232,
+        "y": 208,
+        "width": 900,
+        "height": 56,
+        "top": 208,
+        "right": 1132,
+        "bottom": 264,
+        "left": 232
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "44px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 5397,
+      "width": 1440,
+      "height": 210,
+      "top": 5397,
+      "right": 1440,
+      "bottom": 5607,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 112,
+      "width": 1440,
+      "height": 5050,
+      "top": 112,
+      "right": 1440,
+      "bottom": 5162,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 408,
+      "y": 1089,
+      "width": 624,
+      "height": 42,
+      "top": 1089,
+      "right": 1032,
+      "bottom": 1131,
+      "left": 408
+    },
+    "paint": [],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "home",
+    "variant": "afterstroke",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nHindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 60,
+        "y": 168,
+        "width": 1320,
+        "height": 80,
+        "top": 168,
+        "right": 1380,
+        "bottom": 248,
+        "left": 60
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "72px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 2062.4765625,
+      "width": 1440,
+      "height": 210,
+      "top": 2062.4765625,
+      "right": 1440,
+      "bottom": 2272.4765625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 235.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 763.4921875,
+      "left": 60
+    },
+    "article": {
+      "x": 60,
+      "y": 528,
+      "width": 418.6640625,
+      "height": 427.4921875,
+      "top": 528,
+      "right": 478.6640625,
+      "bottom": 955.4921875,
+      "left": 60
+    },
+    "paint": [
+      "/imgs/header/home-brush-hard-chalk-steel-v1.png",
+      "/imgs/brush-refinement/return-pass-v3.webp"
+    ],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "about",
+    "variant": "afterstroke",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 180,
+        "y": 208,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 208,
+        "right": 251.3359375,
+        "bottom": 232,
+        "left": 180
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 821.1328125,
+      "width": 1440,
+      "height": 210,
+      "top": 821.1328125,
+      "right": 1440,
+      "bottom": 1031.1328125,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 484,
+      "y": 208,
+      "width": 540,
+      "height": 240,
+      "top": 208,
+      "right": 1024,
+      "bottom": 448,
+      "left": 484
+    },
+    "paint": [
+      "/imgs/header/home-brush-hard-chalk-steel-v1.png",
+      "/imgs/brush-refinement/return-pass-v3.webp"
+    ],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "reading",
+    "variant": "afterstroke",
+    "viewport": [
+      1440,
+      1000
+    ],
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "text": "Home\nAbout\nEN\nessay\n겁쟁이의 용기\nOU9999\n·\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 232,
+        "y": 208,
+        "width": 900,
+        "height": 56,
+        "top": 208,
+        "right": 1132,
+        "bottom": 264,
+        "left": 232
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "44px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 112,
+      "top": 0,
+      "right": 1440,
+      "bottom": 112,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 5397,
+      "width": 1440,
+      "height": 210,
+      "top": 5397,
+      "right": 1440,
+      "bottom": 5607,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-desktop-v1.webp\")",
+      "width": "12px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 112,
+      "width": 1440,
+      "height": 5050,
+      "top": 112,
+      "right": 1440,
+      "bottom": 5162,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 408,
+      "y": 1089,
+      "width": 624,
+      "height": 42,
+      "top": 1089,
+      "right": 1032,
+      "bottom": 1131,
+      "left": 408
+    },
+    "paint": [],
+    "viewportName": "desktop"
+  },
+  {
+    "view": "home",
+    "variant": "current",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "Hindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 24,
+        "y": 136,
+        "width": 342,
+        "height": 52,
+        "top": 136,
+        "right": 366,
+        "bottom": 188,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "48px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 3474.625,
+      "width": 390,
+      "height": 328,
+      "top": 3474.625,
+      "right": 390,
+      "bottom": 3802.625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 192.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 606.375,
+      "left": 24
+    },
+    "article": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 346.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 760.375,
+      "left": 24
+    },
+    "paint": [],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "about",
+    "variant": "current",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "ABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 160,
+        "right": 95.3359375,
+        "bottom": 184,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 836,
+      "width": 390,
+      "height": 328,
+      "top": 836,
+      "right": 390,
+      "bottom": 1164,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 24,
+      "y": 352,
+      "width": 342,
+      "height": 210,
+      "top": 352,
+      "right": 366,
+      "bottom": 562,
+      "left": 24
+    },
+    "paint": [],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "reading",
+    "variant": "current",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "essay\n겁쟁이의 용기\nOU9999\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 24,
+        "y": 180,
+        "width": 342,
+        "height": 42,
+        "top": 180,
+        "right": 366,
+        "bottom": 222,
+        "left": 24
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "32px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 4892.5,
+      "width": 390,
+      "height": 328,
+      "top": 4892.5,
+      "right": 390,
+      "bottom": 5220.5,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 96,
+      "width": 390,
+      "height": 4619.5,
+      "top": 96,
+      "right": 390,
+      "bottom": 4715.5,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 24,
+      "y": 664.375,
+      "width": 342,
+      "height": 36,
+      "top": 664.375,
+      "right": 366,
+      "bottom": 700.375,
+      "left": 24
+    },
+    "paint": [],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "home",
+    "variant": "pressure",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "Hindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 24,
+        "y": 136,
+        "width": 342,
+        "height": 52,
+        "top": 136,
+        "right": 366,
+        "bottom": 188,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "48px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 3474.625,
+      "width": 390,
+      "height": 328,
+      "top": 3474.625,
+      "right": 390,
+      "bottom": 3802.625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 192.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 606.375,
+      "left": 24
+    },
+    "article": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 346.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 760.375,
+      "left": 24
+    },
+    "paint": [
+      "/imgs/brush-refinement/pressure-lift-v3.webp"
+    ],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "about",
+    "variant": "pressure",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "ABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 160,
+        "right": 95.3359375,
+        "bottom": 184,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 836,
+      "width": 390,
+      "height": 328,
+      "top": 836,
+      "right": 390,
+      "bottom": 1164,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 24,
+      "y": 352,
+      "width": 342,
+      "height": 210,
+      "top": 352,
+      "right": 366,
+      "bottom": 562,
+      "left": 24
+    },
+    "paint": [
+      "/imgs/brush-refinement/pressure-lift-v3.webp"
+    ],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "reading",
+    "variant": "pressure",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "essay\n겁쟁이의 용기\nOU9999\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 24,
+        "y": 180,
+        "width": 342,
+        "height": 42,
+        "top": 180,
+        "right": 366,
+        "bottom": 222,
+        "left": 24
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "32px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 4892.5,
+      "width": 390,
+      "height": 328,
+      "top": 4892.5,
+      "right": 390,
+      "bottom": 5220.5,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 96,
+      "width": 390,
+      "height": 4619.5,
+      "top": 96,
+      "right": 390,
+      "bottom": 4715.5,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 24,
+      "y": 664.375,
+      "width": 342,
+      "height": 36,
+      "top": 664.375,
+      "right": 366,
+      "bottom": 700.375,
+      "left": 24
+    },
+    "paint": [],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "home",
+    "variant": "afterstroke",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "Hindsight\n\nOnly Clear Later\n\nLatest Articles\n\n7 posts\n\n겁쟁이의 용기\n\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\nESSAY\n최소 비용과 기본 기능으로 신분증 OCR 알고리즘 구현하기\n\n2024년 06월 30일\n\nCLOVA OCR 기본 기능으로 원하는 데이터를 추출하는 과정과 후기\n\nCLOVA-OCR\nALGORITHM\nNext.js 서버 액션으로 AI Text-to-Image 구현하기\n\n2024년 04월 11일\n\nReplicate와 Next.js 서버 액션을 이용한 토이 프로젝트 회고\n\nNEXT.JS\nREPLICATE\n가상화하여 더 나은 무한 스크롤 구현하기\n\n2024년 03월 05일\n\n무한 스크롤에 쌓이는 DOM을 가상화로 줄인 과정\n\nREACT\nREACT-VIRTUOSO\nNext.js에서 동적 이미지 플레이스홀더 구현하기\n\n2024년 02월 08일\n\n빌드 단계에서 이미지별 blur placeholder를 미리 생성한 과정\n\nNEXT.JS\nNext.js 14 App Router 블로그 제작 후기\n\n2024년 02월 01일\n\n블로그 재설계 이유와 후기\n\nNEXT.JS\n완성의 기준이 달라진 2023년\n\n2024년 01월 01일\n\n만들고 나서야 보이기 시작한 것들\n\nESSAY\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "Hindsight",
+      "rect": {
+        "x": 24,
+        "y": 136,
+        "width": 342,
+        "height": 52,
+        "top": 136,
+        "right": 366,
+        "bottom": 188,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "48px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 3474.625,
+      "width": 390,
+      "height": 328,
+      "top": 3474.625,
+      "right": 390,
+      "bottom": 3802.625,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "firstArticle": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 192.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 606.375,
+      "left": 24
+    },
+    "article": {
+      "x": 24,
+      "y": 414,
+      "width": 342,
+      "height": 346.375,
+      "top": 414,
+      "right": 366,
+      "bottom": 760.375,
+      "left": 24
+    },
+    "paint": [
+      "/imgs/header/home-brush-hard-chalk-steel-v1.png",
+      "/imgs/brush-refinement/return-pass-v3.webp"
+    ],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "about",
+    "variant": "afterstroke",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "ABOUT\n\nOnly Clear Later\n\n쉬운 오해\n와\n\n힘든 이해\n로\n\n믿음\n을 저버리지 말자.\n\n이해는 내게 사치가 아니다.\n\n세상을 살아가기 위한 도구\n다.\n\n오유진 · FrontEnd Developer\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "About",
+      "rect": {
+        "x": 24,
+        "y": 160,
+        "width": 71.3359375,
+        "height": 24,
+        "top": 160,
+        "right": 95.3359375,
+        "bottom": 184,
+        "left": 24
+      },
+      "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "16px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 836,
+      "width": 390,
+      "height": 328,
+      "top": 836,
+      "right": 390,
+      "bottom": 1164,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "copy": {
+      "x": 24,
+      "y": 352,
+      "width": 342,
+      "height": 210,
+      "top": 352,
+      "right": 366,
+      "bottom": 562,
+      "left": 24
+    },
+    "paint": [
+      "/imgs/header/home-brush-hard-chalk-steel-v1.png",
+      "/imgs/brush-refinement/return-pass-v3.webp"
+    ],
+    "viewportName": "mobile"
+  },
+  {
+    "view": "reading",
+    "variant": "afterstroke",
+    "viewport": [
+      390,
+      844
+    ],
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "text": "essay\n겁쟁이의 용기\nOU9999\n2026년 07월 18일\n\n개발 뒤에 미뤄 둔 나를 돌아보기\n\n개발 뒤에 미뤄 둔 일\n\n내가 가장 잘한다고 여긴 일을 AI가 더 잘하는 듯했다. 두렵고 불안했다. 코드를 만들고 개발 방법을 나누던 문화의 의미가 앞으로도 같을지 의문이 들었고, 개발자라는 익숙한 역할도 함께 흔들리는 기분이었다.\n\n내게 개발은 오래 쌓아 온 능력이었다. 동시에 사람의 문제보다 내가 다루기 편한 영역이기도 했다. 나와 다른 생각을 가진 사람을 이해하는 일에 비하면 코드를 이해하고 문제를 푸는 일이 편했다. 그런 일 앞에서 나는 개발이 내게 주어진 임무라고 생각하며 한 발 물러나곤 했다.\n\nAI가 흔든 것은 코드를 쓰는 방식만이 아니었다. 익숙한 역할이 흔들리자 그 뒤에 미뤄 둔 일들도 보이기 시작했다.\n\n그중에서도 선명하게 보인 것은 나를 드러내는 일이었다.\n\n사람 앞에서 내 생각을 말하는 일. 부족한 모습으로 평가받는 일. 내가 중요하다고 여기는 것을 다른 사람에게 전하는 일.\n\n링크드인은 가입조차 하지 않았다. 외부 발표를 해 보고 싶었지만 긴장하고 평가받는 장면이 먼저 떠올랐다. 새로운 일을 전부 피한 것은 아니었다. 내가 피한 것은 도전 전체가 아니라, 내 생각을 사람들 앞에 꺼내고 부족한 모습으로 평가받는 자리였다. 개발은 그 두려움에서 한 걸음 물러나 있기 좋은 역할이기도 했다.\n\n기다리던 자리를 먼저 만들었다\n\nAI에 관한 정보를 얻으려고 여러 밋업에 다녔다. 발표자들의 이야기를 들으며 부러웠던 것은 발표 내용만이 아니었다. 자기 생각을 행동으로 옮겨 사람들 앞에 꺼내 놓는 힘. 나는 그 행동력이 부러웠다.\n\n그런 동료와 환경이 내게도 주어지기를 기다렸다. 자리가 먼저 생기면 나도 할 수 있을 것처럼 생각했지만, 계속 기다리기만 해서는 아무것도 달라지지 않을 것 같았다.\n\n이번에는 환경을 조금이라도 직접 만들어 보기로 했다. 내가 좋다고 생각한 개발 방법과 내 관점으로 풀었던 문제를 먼저 꺼내기로 했다. 좋은 경험을 조직에도 전하고 싶었고, 나도 무대에 서 보고 싶었다. AI 변화에 뒤처질 수 있다는 조급함도 섞여 있었다. 어느 하나만 진짜 마음이었던 것은 아니다.\n\n팀장에게 사내 발표를 하고 싶다고 말했다. 개발자들만이 아니라 회사 사람들을 대상으로 발표하고 싶다는 요청도 덧붙였다. 제목은 하네스 엔지니어링, LLM이라는 야생마를 이끄는 힘.\n\n내 목소리를 녹음하며 말투와 목소리, 자신감 있는 태도를 연습했다. 내가 좋은 환경이라고 느낀 회사의 사례도 조사했다. 준비는 앞으로 나아갔지만, 괜히 일을 키우고 있는 것은 아닌지 하는 의심도 나란히 따라왔다.\n\n준비하지 않은 행동\n\n연습할 때와 실제 발표는 달랐다.\n\n발표가 이어질수록 시선은 어느새 노트북 화면 아래에 붙었다. 다시 화면 뒤로 숨는 중이었다.\n\n뭐라도 해야 했다.\n\n순간적으로 “흐앗” 하고 기합을 넣듯 소리를 냈다.\n\n모두의 반응이 같지는 않았다. 몇몇은 놀랐고, 몇몇은 웃었다. 응원의 눈빛을 보내는 사람도 있었다.\n\n여러 표정 사이에서 잘 들어주는 한 사람의 얼굴이 보였다. 그 한 사람의 표정만 보고도 긴장이 풀렸다. 다시 발표를 이어 갈 수 있었다.\n\n안 하던 짓의 기억\n\n발표가 끝나자 후련했다.\n\n발표를 들은 팀원 중에는 하네스를 바로 적용한 사람도 있었다. 발표가 나쁘지 않았다는 말도 들었다.\n\n발표 한 번으로 회사 문화가 달라진 것도, 내가 완전히 다른 사람이 된 것도 아니다. 다만 두려운 채로도 먼저 움직여 본 기억이 남았다.\n\n그 기억은 다음 낯선 선택 앞에서 조금 덜 망설이게 했다. 해커톤에 도전한 것도 예전의 나라면 피했을 선택이었다.\n\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n“바보 같은 나를 표현하는 일을 더는 피하고 싶지 않다.”\n\n발표는 여전히 긴장된다. 그래도 앞으로 또 어떤 안 하던 짓을 하게 될지, 이제는 조금 기대된다.\n\n댓글\n\nOU9999\n\nSome thoughts only find their shape later\n\nRSS\nGitHub\nMail\n\nBuilt with Next.js + Vercel",
+    "title": {
+      "text": "겁쟁이의 용기",
+      "rect": {
+        "x": 24,
+        "y": 180,
+        "width": 342,
+        "height": 42,
+        "top": 180,
+        "right": 366,
+        "bottom": 222,
+        "left": 24
+      },
+      "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+      "size": "32px"
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 96,
+      "top": 0,
+      "right": 390,
+      "bottom": 96,
+      "left": 0
+    },
+    "footer": {
+      "x": 0,
+      "y": 4892.5,
+      "width": 390,
+      "height": 328,
+      "top": 4892.5,
+      "right": 390,
+      "bottom": 5220.5,
+      "left": 0
+    },
+    "logo": "url(\"http://localhost:3210/imgs/header/ou-symbol-negative-space-v1.webp\")",
+    "frame": {
+      "source": "url(\"http://localhost:3210/imgs/header/header-brush-frame-mobile-v1.webp\")",
+      "width": "8px",
+      "opacity": "0.62"
+    },
+    "article": {
+      "x": 0,
+      "y": 96,
+      "width": 390,
+      "height": 4619.5,
+      "top": 96,
+      "right": 390,
+      "bottom": 4715.5,
+      "left": 0
+    },
+    "firstHeading": {
+      "x": 24,
+      "y": 664.375,
+      "width": 342,
+      "height": 36,
+      "top": 664.375,
+      "right": 366,
+      "bottom": 700.375,
+      "left": 24
+    },
+    "paint": [],
+    "viewportName": "mobile"
+  }
+]

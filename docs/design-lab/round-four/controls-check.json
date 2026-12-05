@@ -1,0 +1,52 @@
+{
+  "individual": {
+    "before": "0.0739",
+    "after": "0.0739",
+    "target": "dry-skip",
+    "panels": [
+      [
+        "front",
+        "1.0000"
+      ],
+      [
+        "raked-bristles",
+        "1.0000"
+      ],
+      [
+        "pressure-roll",
+        "1.0000"
+      ],
+      [
+        "lift-turn",
+        "1.0000"
+      ],
+      [
+        "dry-skip",
+        "0.0739"
+      ],
+      [
+        "grain-catch",
+        "1.0000"
+      ],
+      [
+        "dab-drag",
+        "1.0000"
+      ]
+    ]
+  },
+  "about": {
+    "sample": "dry-skip-about",
+    "phase": "0.0739",
+    "h1": "About",
+    "opacity": "1",
+    "svgPhases": [
+      "0.0739",
+      "0.0739"
+    ]
+  },
+  "keyboard": {
+    "phase": "0.0010",
+    "target": "all",
+    "outline": "auto"
+  }
+}

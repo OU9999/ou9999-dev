@@ -17,7 +17,7 @@ const HomeBrushMark = ({ className }: HomeBrushMarkProps) => {
         src="/imgs/header/home-brush-hard-chalk-steel-v1.png"
         fill
         className="object-contain grayscale brightness-110"
-        sizes="(min-width: 1024px) 820px, (min-width: 768px) 720px, 320px"
+        sizes="(min-width: 1024px) 520px, (min-width: 768px) 440px, 272px"
         preload
       />
     </div>

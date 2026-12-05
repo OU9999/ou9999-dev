@@ -45,6 +45,8 @@ interface TagItemProps {
 }
 
 const mobileMenuPanelId = "mobile-menu-panel";
+const focusableElementSelector =
+  'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 const translatablePaths = new Set(["/", "/about", "/popover"]);
 
 const getPathWithoutLocale = (pathname: string): string => {
@@ -91,7 +93,7 @@ const MobileMenuLink = ({
     <Link
       href={href}
       lang={lang}
-      className="font-brand text-[32px] font-normal leading-none text-google-paper/86 transition-colors hover:text-white"
+      className="inline-flex min-h-11 min-w-11 items-center justify-center font-brand text-[28px] font-normal leading-9 text-google-paper transition-colors hover:text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-google-paper"
       onClick={onClick}
     >
       {text}
@@ -103,11 +105,11 @@ const TagItem = ({ count, locale, onClick, title }: TagItemProps) => {
   return (
     <Link
       href={getLocalizedPath(locale, "/tags/" + encodeURIComponent(title))}
-      className="group inline-flex items-baseline gap-2 px-2 py-1 font-brand leading-none text-google-paper/58 transition-colors hover:text-white"
+      className="group inline-flex min-h-11 min-w-11 items-baseline gap-2 px-2 py-1 font-brand text-base leading-6 text-google-muted transition-colors hover:text-google-paper focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-google-paper"
       onClick={onClick}
     >
       <span className="text-lg uppercase">{title}</span>
-      <span className="text-sm text-google-paper/42 transition-colors group-hover:text-white/72">
+      <span className="text-sm text-google-muted transition-colors group-hover:text-google-paper">
         ({count})
       </span>
     </Link>
@@ -129,6 +131,8 @@ const PopoverButton = ({
 }: PopoverButtonProps) => {
   const [isOpen, setIsOpen] = useState(false);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const openerButtonRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
   const targetLocale = locale === defaultLocale ? "en" : defaultLocale;
   const localeSwitchHref = getLocaleSwitchHref(locale, pathname);
@@ -142,7 +146,7 @@ const PopoverButton = ({
   };
 
   /**
-   * Keep the mobile menu modal by locking the page behind it and allowing Escape to close it while open.
+   * Keep the mobile menu modal contained by locking page scroll, trapping focus, and allowing Escape to close it while open.
    */
   useEffect(() => {
     if (!isOpen) {
@@ -152,16 +156,56 @@ const PopoverButton = ({
     const rootElement = document.documentElement;
     const hadOverflowHidden =
       rootElement.classList.contains("overflow-hidden");
+    const openerButtonElement = openerButtonRef.current;
 
     rootElement.classList.add("overflow-hidden");
     closeButtonRef.current?.focus();
 
     const handleKeyDown = (event: KeyboardEvent): void => {
-      if (event.key !== "Escape") {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        setIsOpen(false);
         return;
       }
 
-      setIsOpen(false);
+      if (event.key !== "Tab") {
+        return;
+      }
+
+      const panelElement = panelRef.current;
+      if (!panelElement) {
+        return;
+      }
+
+      const focusableElements = Array.from(
+        panelElement.querySelectorAll<HTMLElement>(focusableElementSelector)
+      );
+
+      if (focusableElements.length === 0) {
+        event.preventDefault();
+        return;
+      }
+
+      const firstFocusableElement = focusableElements[0];
+      const lastFocusableElement =
+        focusableElements[focusableElements.length - 1];
+
+      if (!panelElement.contains(document.activeElement)) {
+        event.preventDefault();
+        firstFocusableElement.focus();
+        return;
+      }
+
+      if (event.shiftKey && document.activeElement === firstFocusableElement) {
+        event.preventDefault();
+        lastFocusableElement.focus();
+        return;
+      }
+
+      if (!event.shiftKey && document.activeElement === lastFocusableElement) {
+        event.preventDefault();
+        firstFocusableElement.focus();
+      }
     };
 
     window.addEventListener("keydown", handleKeyDown);
@@ -172,17 +216,20 @@ const PopoverButton = ({
       if (!hadOverflowHidden) {
         rootElement.classList.remove("overflow-hidden");
       }
+
+      openerButtonElement?.focus();
     };
   }, [isOpen]);
 
   return (
     <div className="flex md:hidden">
       <button
+        ref={openerButtonRef}
         type="button"
         aria-controls={mobileMenuPanelId}
         aria-expanded={isOpen}
         aria-label={openLabel}
-        className="inline-flex h-11 w-11 items-center justify-center text-google-paper/88 transition-colors hover:text-white"
+        className="inline-flex h-11 w-11 items-center justify-center text-google-paper transition-colors hover:text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-google-paper"
         onClick={handleOpenClick}
       >
         <svg width="24" height="24">
@@ -200,17 +247,18 @@ const PopoverButton = ({
         createPortal(
           <div
             id={mobileMenuPanelId}
+            ref={panelRef}
             role="dialog"
             aria-modal="true"
             aria-label={menuLabel}
-            className="fixed inset-0 z-50 overflow-y-auto bg-google-ink px-6 pb-10 pt-4 text-google-paper shadow-[0_0_80px_rgb(0_0_0/0.48)]"
+            className="fixed inset-0 z-50 overflow-y-auto bg-google-ink px-6 pb-10 pt-4 text-google-paper"
           >
             <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-[480px] flex-col">
-              <div className="flex h-[58px] items-center justify-between">
+              <div className="flex h-14 items-center justify-between border-b border-google-paper/12">
                 <Link
                   href={homeHref}
                   aria-label="OU9999 home"
-                  className="flex h-10 w-[72px] items-center justify-center overflow-hidden"
+                  className="flex h-11 w-[72px] items-center justify-center overflow-hidden outline-none focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-google-paper"
                   onClick={handleCloseClick}
                 >
                   <span
@@ -222,7 +270,7 @@ const PopoverButton = ({
                   ref={closeButtonRef}
                   type="button"
                   aria-label={closeLabel}
-                  className="inline-flex h-11 w-11 items-center justify-center fill-google-paper/88 transition-colors hover:fill-white"
+                  className="inline-flex h-11 w-11 items-center justify-center fill-google-paper transition-colors hover:fill-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-google-paper"
                   onClick={handleCloseClick}
                 >
                   <XIcon />
@@ -231,12 +279,12 @@ const PopoverButton = ({
 
               <nav
                 aria-label={menuLabel}
-                className="mt-12 flex flex-col items-center"
+                className="mt-10 flex w-full flex-col items-center border-b border-google-paper/12 pb-10"
               >
-                <p className="font-brand text-[44px] font-semibold leading-none text-google-paper">
+                <p className="font-brand text-base font-normal leading-6 text-google-muted">
                   {menuLabel}
                 </p>
-                <div className="mt-7 flex flex-col items-center gap-5">
+                <div className="mt-6 flex flex-col items-center gap-4">
                   <MobileMenuLink
                     href={homeHref}
                     text={homeLabel}
@@ -258,15 +306,15 @@ const PopoverButton = ({
 
               <section
                 aria-labelledby="mobile-menu-tags-heading"
-                className="mt-14 flex flex-col items-center"
+                className="flex w-full flex-col items-center pt-10"
               >
                 <p
                   id="mobile-menu-tags-heading"
-                  className="font-brand text-[44px] font-semibold leading-none text-google-paper"
+                  className="font-brand text-base font-normal leading-6 text-google-muted"
                 >
                   {tagLabel}
                 </p>
-                <div className="mt-7 flex flex-col items-center gap-4">
+                <div className="mt-6 flex flex-col items-center gap-2">
                   {tags.map((tag) => (
                     <TagItem
                       key={"MOBILEMENUTAG" + tag.tag}

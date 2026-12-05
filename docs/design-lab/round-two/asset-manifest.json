@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "capillary-ink",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-cddb291b-2278-40f4-8579-c97a9df74e8b.png",
+    "destination": "public/imgs/visual-lab/capillary-ink.webp",
+    "status": "selected",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "bytes": 217276
+  },
+  {
+    "slug": "chisel-chalk",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-372e507f-2c97-4f52-b7c4-7553ffb515e8.png",
+    "destination": "public/imgs/visual-lab/chisel-chalk.webp",
+    "status": "selected",
+    "width": 1774,
+    "height": 887,
+    "hasAlpha": true,
+    "bytes": 452906
+  },
+  {
+    "slug": "carbon-overprint",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-d63b874c-be43-4730-8b6a-1f1ce0e3bb3e.png",
+    "destination": "public/imgs/visual-lab/carbon-overprint.webp",
+    "status": "selected",
+    "width": 1881,
+    "height": 836,
+    "hasAlpha": true,
+    "bytes": 501284
+  },
+  {
+    "slug": "silver-frottage",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-b9c87b6f-3483-4f34-bc18-f216a3c74352.png",
+    "status": "rejected: dense gouache band rather than pencil line rubbing",
+    "hasAlpha": true
+  },
+  {
+    "slug": "silver-frottage-v2",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-6ba0037b-1e50-4cd2-9189-8b4dc5f84400.png",
+    "destination": "public/imgs/visual-lab/silver-frottage.webp",
+    "status": "selected: graphite crosshatching with thin loops and varied rubbing pressure",
+    "width": 2172,
+    "height": 724,
+    "hasAlpha": true,
+    "bytes": 191040
+  }
+]

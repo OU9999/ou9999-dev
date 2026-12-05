@@ -1,16 +1,14 @@
 "use client";
 
+import { motion, useAnimationControls } from "motion/react";
 import Image from "next/image";
-import { motion } from "motion/react";
-import { useState, type ReactEventHandler } from "react";
 
 const brushStrokeEase = [0.68, 0, 0.18, 1] as const;
 
-const aboutBrushStrokePreset = {
+const desktopBrushRevealPreset = {
   hidden: {
     clipPath: "inset(0% 0% 100% 0%)",
-    opacity: 0.84,
-    y: -18,
+    y: -8,
   },
   visible: {
     clipPath: [
@@ -19,10 +17,30 @@ const aboutBrushStrokePreset = {
       "inset(0% 0% 9% 0%)",
       "inset(0% 0% 0% 0%)",
     ],
-    opacity: [0.84, 0.96, 1, 1],
-    y: [-18, -7, 1, 0],
+    y: [-8, -4, 1, 0],
     transition: {
-      duration: 1.28,
+      duration: 1.12,
+      ease: brushStrokeEase,
+      times: [0, 0.24, 0.78, 1],
+    },
+  },
+};
+
+const mobileBrushRevealPreset = {
+  hidden: {
+    clipPath: "inset(0% 100% 0% 0%)",
+    x: -8,
+  },
+  visible: {
+    clipPath: [
+      "inset(0% 100% 0% 0%)",
+      "inset(0% 56% 0% 0%)",
+      "inset(0% 9% 0% 0%)",
+      "inset(0% 0% 0% 0%)",
+    ],
+    x: [-8, -4, 1, 0],
+    transition: {
+      duration: 1.12,
       ease: brushStrokeEase,
       times: [0, 0.24, 0.78, 1],
     },
@@ -30,33 +48,57 @@ const aboutBrushStrokePreset = {
 };
 
 const AboutBrushLayer = () => {
-  const [isBrushLoaded, setIsBrushLoaded] = useState(false);
+  const desktopControls = useAnimationControls();
+  const mobileControls = useAnimationControls();
 
-  const handleBrushLoad: ReactEventHandler<HTMLImageElement> = () => {
-    setIsBrushLoaded(true);
+  const revealDesktopBrush = () => {
+    desktopControls.set("hidden");
+    void desktopControls.start("visible");
+  };
+
+  const revealMobileBrush = () => {
+    mobileControls.set("hidden");
+    void mobileControls.start("visible");
   };
 
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
+      className="pointer-events-none mt-6 block w-full"
+      data-testid="about-brush-reveal-layer"
     >
       <motion.div
-        className="absolute -left-[205px] top-36 h-[900px] w-[613px] max-w-none motion-reduce:!transform-none motion-reduce:![clip-path:inset(0%)] motion-reduce:!opacity-100 md:-left-[320px] md:top-[178px] md:h-[1120px] md:w-[762px]"
-        data-loaded={isBrushLoaded}
-        data-testid="about-brush-reveal-layer"
-        initial="hidden"
-        animate={isBrushLoaded ? "visible" : "hidden"}
-        variants={aboutBrushStrokePreset}
+        animate={desktopControls}
+        className="relative hidden aspect-[620/911] w-[224px] motion-reduce:!transform-none motion-reduce:![clip-path:inset(0%)] lg:block"
+        data-testid="about-brush-layer-desktop"
+        initial={false}
+        variants={desktopBrushRevealPreset}
       >
         <Image
           alt=""
           src="/imgs/about/about-brush-left.png"
           fill
-          className="object-contain opacity-[0.34] grayscale md:opacity-[0.72]"
-          sizes="(min-width: 768px) 764px, 613px"
+          className="object-contain opacity-[0.72] grayscale brightness-110 [mask-image:linear-gradient(to_bottom,black_0%,black_82%,transparent_100%)] [mask-position:center] [mask-repeat:no-repeat] [mask-size:100%_100%] [-webkit-mask-image:linear-gradient(to_bottom,black_0%,black_82%,transparent_100%)] [-webkit-mask-position:center] [-webkit-mask-repeat:no-repeat] [-webkit-mask-size:100%_100%]"
+          sizes="224px"
           preload
-          onLoad={handleBrushLoad}
+          onLoad={revealDesktopBrush}
+        />
+      </motion.div>
+      <motion.div
+        animate={mobileControls}
+        className="relative block aspect-[4/1] w-[min(100%,272px)] motion-reduce:!transform-none motion-reduce:![clip-path:inset(0%)] lg:hidden"
+        data-testid="about-brush-layer-mobile"
+        initial={false}
+        variants={mobileBrushRevealPreset}
+      >
+        <Image
+          alt=""
+          src="/imgs/header/home-brush-hard-chalk-steel-v1.png"
+          fill
+          className="object-contain opacity-[0.78] grayscale brightness-110"
+          sizes="272px"
+          preload
+          onLoad={revealMobileBrush}
         />
       </motion.div>
     </div>

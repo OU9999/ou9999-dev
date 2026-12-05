@@ -22,12 +22,12 @@ const HighlightQuote = ({
   const tokens = ["“", ...(text.match(/\S+\s*/g) ?? []), "”"];
 
   return (
-    <figure className="not-prose relative left-1/2 my-28 w-[min(1032px,calc(100vw-48px))] -translate-x-1/2 text-center md:my-36">
+    <figure className="not-prose relative left-1/2 my-16 w-[min(832px,calc(100vw-48px))] -translate-x-1/2 text-center md:my-24">
       <blockquote
         {...props}
         className={cn(
-          "m-0 border-0 p-0 text-center font-sans text-[3.625rem] font-normal leading-[1.05] tracking-normal text-google-paper lg:text-[5.625rem] lg:leading-[0.95]",
           className,
+          "m-0 border-0 p-0 text-center font-sans text-[34px] font-normal leading-[46px] tracking-normal text-google-paper md:text-[44px] md:leading-[60px] lg:text-[48px] lg:leading-[65px]"
         )}
       >
         <span className="sr-only">{`“${text}”`}</span>
@@ -43,8 +43,8 @@ const HighlightQuote = ({
               <motion.span
                 key={`${token}-${index}`}
                 className={cn(
-                  "max-md:!opacity-100",
-                  index === 0 && "-ml-[0.46em]",
+                  "max-md:!opacity-100 motion-reduce:!opacity-100",
+                  index === 0 && "-ml-[0.2em] md:-ml-[0.25em]"
                 )}
                 variants={textRevealWordPreset}
               >
@@ -55,7 +55,7 @@ const HighlightQuote = ({
         </motion.span>
       </blockquote>
       {attribution && (
-        <figcaption className="mt-8 text-center text-lg font-normal leading-[1.4] text-google-paper lg:mt-10 lg:text-xl">
+        <figcaption className="mt-6 text-center font-sans text-sm font-normal leading-[22px] text-google-muted md:mt-8">
           {attribution}
         </figcaption>
       )}

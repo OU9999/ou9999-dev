@@ -1,0 +1,27 @@
+{
+  "baselineFiles": 239,
+  "changed": [
+    "docs/design-lab/README.md",
+    "docs/design-lab/round-three/README.md",
+    "src/components/brush-motion-study/motion-data.ts",
+    "src/components/brush-motion-study/motion-native-preview.tsx"
+  ],
+  "missing": [],
+  "changesOutsideNewStudy": [
+    "docs/design-lab/README.md",
+    "docs/design-lab/round-three/README.md"
+  ],
+  "newlyModifiedTracked": [],
+  "originalAssetChanges": [],
+  "brokenDocLinks": [],
+  "sourceHashes": {
+    "bristle-masks.tsx": "7dbfa23906a795ee7d8852cb7e9244f37d1fa5b7bac57bb129ce45d73c0db22d",
+    "deposit-masks.tsx": "d1860faa83127da2a3232e59e3361c245011b1c4c75ad7b50762a6e957529c99",
+    "motion-math.ts": "aec1786bbe4443e3d4831391171613cb6374938051823a61ea2c02b529551e9c",
+    "brush-motion-paint.tsx": "d08c5dbbd44b14150a2689087c7e616b0d7bc45f104a3b898cb99917b2bfbd3e"
+  },
+  "export": {
+    "testDirectory": false,
+    "htmlFiles": 36
+  }
+}

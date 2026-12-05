@@ -1,0 +1,716 @@
+[
+  {
+    "name": "DrySkipMask",
+    "vertical": false,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 2199163,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 6364283,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 11136625,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 15532673,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 19206338,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 21732530,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 22807754,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 22883469,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 22917502,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 22996905,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 23027620,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 23027636,
+        "withdrawn": 0
+      }
+    ]
+  },
+  {
+    "name": "GrainCatchMask",
+    "vertical": false,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 1025291,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 4451166,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 8096315,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 11585511,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 14941538,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 17529068,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 20215457,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 21997722,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 22842696,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 23020385,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 23027636,
+        "withdrawn": 0
+      }
+    ]
+  },
+  {
+    "name": "DabDragMask",
+    "vertical": false,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 38802,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 5262244,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 5284819,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 5284819,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 10432197,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 14198733,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 16165940,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 18831827,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 18831827,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 18831827,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 21999050,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 22815134,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 22986632,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 23027636,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 23027636,
+        "withdrawn": 0
+      }
+    ]
+  },
+  {
+    "name": "DrySkipMask",
+    "vertical": true,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 1275,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 89357,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 978428,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 3667972,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 8157180,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 14666695,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 21492077,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 28072375,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 32104779,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 34919891,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 36471211,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 37453960,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 38063316,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 38180336,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 38180640,
+        "withdrawn": 0
+      }
+    ]
+  },
+  {
+    "name": "GrainCatchMask",
+    "vertical": true,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 20152,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 519727,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 2464151,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 5905976,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 10268194,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 15149392,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 20076126,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 25167328,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 29443876,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 32421994,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 34488353,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 36230159,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 37435445,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 38180481,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 38180640,
+        "withdrawn": 0
+      }
+    ]
+  },
+  {
+    "name": "DabDragMask",
+    "vertical": true,
+    "zeroInk": 0,
+    "maxFinalDifference": 0,
+    "maxNearFinalDifference": 0,
+    "samples": [
+      {
+        "p": 0,
+        "ink": 0,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.05,
+        "ink": 58146,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.1,
+        "ink": 6849935,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.15,
+        "ink": 7117511,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.2,
+        "ink": 7117511,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.25,
+        "ink": 13589316,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.3,
+        "ink": 18718323,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.35,
+        "ink": 21177539,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.4,
+        "ink": 26935172,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.45,
+        "ink": 26935172,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.5,
+        "ink": 26935211,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.55,
+        "ink": 32349562,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.6,
+        "ink": 34315268,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.65,
+        "ink": 35878396,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.7,
+        "ink": 37064131,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.75,
+        "ink": 37064131,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.8,
+        "ink": 37232384,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.85,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.9,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.95,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 0.999,
+        "ink": 38180640,
+        "withdrawn": 0
+      },
+      {
+        "p": 1,
+        "ink": 38180640,
+        "withdrawn": 0
+      }
+    ]
+  }
+]
