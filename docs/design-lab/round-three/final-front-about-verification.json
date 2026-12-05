@@ -1,0 +1,44 @@
+{
+  "playbackRate": 1,
+  "method": "Actual replay query; no synthetic actor state",
+  "partial": {
+    "url": "http://localhost:3210/test/brush-refinement/preview/pressure-about?motion=on&replay=941",
+    "axis": "y",
+    "transform": "matrix(1, 0, 0, 1, 0, 387.333)",
+    "actors": 1,
+    "slot": {
+      "x": 180,
+      "y": 256,
+      "width": 224,
+      "height": 329.1328125,
+      "top": 256,
+      "right": 404,
+      "bottom": 585.1328125,
+      "left": 180
+    },
+    "copy": {
+      "x": 484,
+      "y": 208,
+      "width": 540,
+      "height": 240,
+      "top": 208,
+      "right": 1024,
+      "bottom": 448,
+      "left": 484
+    }
+  },
+  "settled": {
+    "transform": "matrix(1, 0, 0, 1, 0, 951)",
+    "overflow": 0,
+    "copy": {
+      "x": 484,
+      "y": 208,
+      "width": 540,
+      "height": 240,
+      "top": 208,
+      "right": 1024,
+      "bottom": 448,
+      "left": 484
+    }
+  }
+}

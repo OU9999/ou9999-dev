@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "variant": "pressure",
+      "view": "home",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    },
+    {
+      "variant": "pressure",
+      "view": "about",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    },
+    {
+      "variant": "pressure",
+      "view": "reading",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    },
+    {
+      "variant": "afterstroke",
+      "view": "home",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    },
+    {
+      "variant": "afterstroke",
+      "view": "about",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    },
+    {
+      "variant": "afterstroke",
+      "view": "reading",
+      "osReduced": true,
+      "h1Opacity": "1",
+      "animatedPaths": 0,
+      "hiddenPaint": [],
+      "overflow": 0,
+      "issueText": null
+    }
+  ],
+  "gallery": {
+    "osReduced": true,
+    "buttons": [
+      {
+        "text": "모션 감소",
+        "disabled": true,
+        "pressed": "false"
+      },
+      {
+        "text": "↻ 완성 상태 보기",
+        "disabled": false,
+        "pressed": null
+      }
+    ]
+  }
+}

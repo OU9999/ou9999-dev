@@ -1,0 +1,26 @@
+{
+  "mobile": {
+    "width": 320,
+    "overflow": false,
+    "phase": "0.5000",
+    "frameWidth": 320,
+    "smallTargets": []
+  },
+  "reduced": {
+    "phase": "1.0000",
+    "playing": "false",
+    "disabledReplay": true,
+    "media": true,
+    "notice": "같은 붓, 다른 접촉\n앞선 붓질 비교 ↗\n전체 다시 재생\n이어서 재생\n완성 상태\n모션 감소 · 수동 단계 비교 가능\n단계 100%\n움직이다 멈추거나, 직접 밀어 중간 결을 비교하세요.",
+    "individualDisabled": true
+  },
+  "manual": {
+    "before": "0.5000",
+    "after": "0.5000",
+    "playing": "false"
+  },
+  "focus": {
+    "outline": "solid",
+    "width": "2px"
+  }
+}

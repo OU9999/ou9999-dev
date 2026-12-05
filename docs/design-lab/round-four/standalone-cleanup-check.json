@@ -1,0 +1,20 @@
+{
+  "standalone": {
+    "sample": "pressure-roll-about",
+    "phase": "0.5000",
+    "overflow": false,
+    "h1Opacity": "1",
+    "focus": [
+      "solid",
+      "2px"
+    ],
+    "smallTargets": []
+  },
+  "cleanup": {
+    "path": "/",
+    "bodyLocked": false,
+    "inert": 0,
+    "headerVisible": "visible",
+    "footerVisible": "visible"
+  }
+}

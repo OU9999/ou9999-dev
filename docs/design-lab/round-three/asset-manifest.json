@@ -1,0 +1,166 @@
+[
+  {
+    "key": "pressure-lift",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-30aa200d-2599-46d8-acd8-1c4f734d7760.png",
+    "raw": {
+      "width": 1983,
+      "height": 793,
+      "maxAlpha": 255,
+      "bbox": {
+        "left": 89,
+        "top": 211,
+        "width": 1812,
+        "height": 430
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/pressure-lift.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 218,
+        "top": 67,
+        "width": 1162,
+        "height": 276
+      }
+    },
+    "preparation": "Trim alpha <= 8 margins and uniformly fit original-family optical bounds; preserve paint aspect ratio and alpha; lossless WebP on transparent canvas.",
+    "status": "rejected: smooth comb teeth or separate digital-looking underline"
+  },
+  {
+    "key": "return-pass",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-852e40c4-6e88-4e09-9912-cbc4599b9c13.png",
+    "raw": {
+      "width": 1983,
+      "height": 793,
+      "maxAlpha": 255,
+      "bbox": {
+        "left": 348,
+        "top": 560,
+        "width": 1363,
+        "height": 62
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/return-pass.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 350,
+        "top": 289,
+        "width": 950,
+        "height": 43
+      }
+    },
+    "preparation": "Trim alpha <= 8 margins and uniformly fit original-family optical bounds; preserve paint aspect ratio and alpha; lossless WebP on transparent canvas.",
+    "status": "rejected: smooth comb teeth or separate digital-looking underline"
+  },
+  {
+    "key": "pressure-lift-v2",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-70591358-645b-4584-abb5-c9c4f43ca567.png",
+    "raw": {
+      "width": 1983,
+      "height": 793,
+      "bbox": {
+        "left": 108,
+        "top": 202,
+        "width": 1794,
+        "height": 435
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/pressure-lift-v2.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 218,
+        "top": 64,
+        "width": 1162,
+        "height": 282
+      }
+    },
+    "status": "rejected: smooth comb teeth remain",
+    "preparation": "Trim alpha<=8 margin; uniformly fit opticalbounds without distorting grain or changing alpha."
+  },
+  {
+    "key": "return-pass-v2",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-b7a4e39b-0f55-412f-b520-2ca4b085283c.png",
+    "raw": {
+      "width": 1983,
+      "height": 793,
+      "bbox": {
+        "left": 260,
+        "top": 480,
+        "width": 1537,
+        "height": 133
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/return-pass-v2.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 350,
+        "top": 239,
+        "width": 950,
+        "height": 82
+      }
+    },
+    "status": "intermediate, not connected: closed bright contact and U-shaped line remain",
+    "preparation": "Trim alpha<=8 margin; uniformly fit opticalbounds without distorting grain or changing alpha."
+  },
+  {
+    "key": "pressure-lift-v3",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-8093d486-a191-43a6-ab39-3d00f7286ee7.png",
+    "raw": {
+      "width": 2170,
+      "height": 725,
+      "bbox": {
+        "left": 298,
+        "top": 173,
+        "width": 1580,
+        "height": 383
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/pressure-lift-v3.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 218,
+        "top": 64,
+        "width": 1162,
+        "height": 282
+      }
+    },
+    "status": "connected candidate; user selection pending",
+    "preparation": "Trim alpha<=8 margin; uniformly fit opticalbounds without distorting grain or changing alpha."
+  },
+  {
+    "key": "return-pass-v3",
+    "source": "/Users/ou9999/.codex/generated_images/01a191f8-960a-71c0-a654-cdb5a7984872/exec-044166a2-b7e7-4645-93cb-1009d8a82b0f.png",
+    "raw": {
+      "width": 2170,
+      "height": 725,
+      "bbox": {
+        "left": 187,
+        "top": 173,
+        "width": 1817,
+        "height": 437
+      }
+    },
+    "output": {
+      "path": "public/imgs/brush-refinement/return-pass-v3.webp",
+      "width": 1600,
+      "height": 400,
+      "ink": {
+        "left": 597,
+        "top": 225,
+        "width": 457,
+        "height": 110
+      }
+    },
+    "status": "connected candidate; user selection pending",
+    "preparation": "Trim alpha<=8 margin; uniformly fit opticalbounds without distorting grain or changing alpha."
+  }
+]

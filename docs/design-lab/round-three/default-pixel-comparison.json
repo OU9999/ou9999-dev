@@ -1,0 +1,39 @@
+{
+  "method": "RGB screenshot absolute difference. Home desktop recaptured after all 7 streamed articles and viewport images arrived; About recaptured after the active large brush and all four underlines explicitly reached inset(0%). Differences may include browser rasterization; this is corroboration, not proof of all runtime behavior.",
+  "rows": [
+    {
+      "view": "home",
+      "width": 1440,
+      "channelsDifferentOver2": 8,
+      "channelMeanAbsoluteDifference": 0.020767824074074074,
+      "max": 3
+    },
+    {
+      "view": "reading",
+      "width": 1440,
+      "channelsDifferentOver2": 24,
+      "channelMeanAbsoluteDifference": 0.11401388888888889,
+      "max": 3
+    },
+    {
+      "view": "home",
+      "width": 390,
+      "channelsDifferentOver2": 3,
+      "channelMeanAbsoluteDifference": 0.07197917932515088,
+      "max": 3
+    },
+    {
+      "view": "reading",
+      "width": 390,
+      "channelsDifferentOver2": 3,
+      "channelMeanAbsoluteDifference": 0.06018451006602665,
+      "max": 3
+    }
+  ],
+  "excluded": [
+    {
+      "view": "about",
+      "reason": "Initial baseline screen was sampled during onLoad-triggered reveal even though generic clip checks had briefly passed. No pixel-equivalence assertion. Full current-default reference screenshots replaced after explicit active-brush and four-underline inset(0%) gates; original AboutBrushLayer unchanged."
+    }
+  ]
+}
