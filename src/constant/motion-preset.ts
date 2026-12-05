@@ -3,13 +3,13 @@ const editorialEase = [0.8, 0, 0.2, 1] as const;
 const motionDuration = {
   fast: 0.2,
   base: 0.4,
-  entrance: 0.7,
+  entrance: 0.5,
   textReveal: 0.32,
 };
 
 const motionStagger = {
-  tight: 0.08,
-  base: 0.12,
+  tight: 0.04,
+  base: 0.06,
 };
 
 const fadeUpPreset = {
@@ -106,7 +106,7 @@ const homeBrushRevealPreset = {
   visible: {
     clipPath: "inset(0% 0% 0% 0%)",
     transition: {
-      duration: 0.86,
+      duration: motionDuration.entrance,
       ease: editorialEase,
     },
   },
