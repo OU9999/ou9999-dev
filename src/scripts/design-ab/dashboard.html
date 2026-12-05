@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Design comparison</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/design-ab.css" />
+  </head>
+  <body>
+    <div class="ab-app">
+      <header class="ab-header">
+        <div class="ab-header-inner">
+          <div>
+            <p class="ab-eyebrow">LOCAL DESIGN REVIEW</p>
+            <h1 class="ab-title">A/B/C comparison</h1>
+            <p class="ab-description">
+              선택한 두 버전을 같은 CSS viewport에서 비교합니다.
+            </p>
+          </div>
+          <p id="environment-status" class="ab-environment" role="status">
+            서버 연결 중…
+          </p>
+        </div>
+      </header>
+
+      <main class="ab-main">
+        <section class="ab-controls" aria-labelledby="controls-title">
+          <div class="ab-controls-heading">
+            <div class="ab-controls-heading-row">
+              <h2 id="controls-title" class="ab-section-title">비교 조건</h2>
+              <button
+                id="replay-animations"
+                class="ab-replay-button"
+                type="button"
+                disabled
+              >
+                애니메이션 다시 보기
+              </button>
+            </div>
+            <p class="ab-help-text">
+              프레임 안의 링크도 각 정적 서버에서 계속 탐색할 수 있습니다. 애니메이션 다시 보기로 두 화면을 처음부터 다시 불러올 수 있습니다.
+            </p>
+          </div>
+
+          <div class="ab-control-grid">
+            <label class="ab-control-field" for="route-select">
+              <span class="ab-control-label">경로 / Route</span>
+              <select id="route-select" class="ab-select">
+                <option value="home">홈 / Home</option>
+                <option value="about">소개 / About</option>
+                <option value="retrospective">회고 / Retrospective</option>
+                <option value="courage">회고 · 겁쟁이의 용기 / Courage</option>
+                <option value="technical">기술 / Technical</option>
+                <option value="id-ocr">기술 · 신분증 OCR / ID OCR</option>
+                <option value="better-infinite-scroll">기술 · Infinite scroll</option>
+                <option value="dynamic-image-placeholder">기술 · Image placeholder</option>
+                <option value="blog">기술 · App Router</option>
+                <option value="tag">태그 / Tag</option>
+              </select>
+            </label>
+
+            <label class="ab-control-field" for="pair-select">
+              <span class="ab-control-label">버전 비교 / Pair</span>
+              <select id="pair-select" class="ab-select">
+                <option value="bc">B ↔ C · 첫 개선 / 붓질 재통합</option>
+                <option value="ab">A ↔ B · 기존 / 첫 개선</option>
+                <option value="ac">A ↔ C · 기존 / 붓질 재통합</option>
+              </select>
+            </label>
+
+            <label class="ab-control-field" for="locale-select">
+              <span class="ab-control-label">언어 / Locale</span>
+              <select id="locale-select" class="ab-select">
+                <option value="ko">한국어 / Korean</option>
+                <option value="en">English</option>
+              </select>
+            </label>
+
+            <label class="ab-control-field" for="viewport-select">
+              <span class="ab-control-label">CSS viewport</span>
+              <select id="viewport-select" class="ab-select">
+                <option value="390">390×844px · mobile</option>
+                <option value="768">768×1024px · medium</option>
+                <option value="1440">1440×1000px · desktop</option>
+              </select>
+            </label>
+
+            <label class="ab-check-field" for="sync-scroll">
+              <input id="sync-scroll" type="checkbox" checked />
+              <span>스크롤 동기화 / Sync scroll</span>
+            </label>
+          </div>
+        </section>
+
+        <section class="ab-compare-grid" aria-label="Selected version pair rendered pages">
+          <article class="ab-frame-card" data-panel="left" data-side="a">
+            <header class="ab-frame-card-header">
+              <div>
+                <p id="frame-a-label" class="ab-frame-label">B · 첫 개선</p>
+                <h2 id="frame-a-title" class="ab-frame-title">첫 개선 결과</h2>
+              </div>
+              <a
+                id="open-a"
+                class="ab-open-link"
+                href="/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                새창 ↗
+              </a>
+            </header>
+            <div class="ab-frame-stage" data-ready="false" data-panel="left" data-side="a">
+              <p class="ab-frame-loading">화면을 불러오는 중…</p>
+              <div class="ab-frame-shell">
+                <iframe id="frame-a" class="ab-frame" title="A baseline page"></iframe>
+              </div>
+            </div>
+          </article>
+
+          <article class="ab-frame-card" data-panel="right" data-side="b">
+            <header class="ab-frame-card-header">
+              <div>
+                <p id="frame-b-label" class="ab-frame-label">C · 붓질 재통합</p>
+                <h2 id="frame-b-title" class="ab-frame-title">붓질 재통합 결과</h2>
+              </div>
+              <a
+                id="open-b"
+                class="ab-open-link"
+                href="/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                새창 ↗
+              </a>
+            </header>
+            <div class="ab-frame-stage" data-ready="false" data-panel="right" data-side="b">
+              <p class="ab-frame-loading">화면을 불러오는 중…</p>
+              <div class="ab-frame-shell">
+                <iframe id="frame-b" class="ab-frame" title="B current page"></iframe>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="ab-footer">
+        <p>
+          A: <code id="a-origin">—</code> · B: <code id="b-origin">—</code> ·
+          C: <code id="c-origin">—</code>
+        </p>
+        <p>댓글 테마는 로컬 브라우저의 외부 CSS 접근 정책에 따라 다르게 보일 수 있습니다.</p>
+      </footer>
+    </div>
+    <script src="/dashboard.js" defer></script>
+  </body>
+</html>
