@@ -18,7 +18,7 @@ const BackButton = ({ label }: BackButtonProps) => {
     <button
       type="button"
       aria-label={label}
-      className="fixed right-10 top-10 h-10 w-10 fill-google-paper/88 transition-colors hover:fill-white"
+      className="fixed right-6 top-4 inline-flex h-11 w-11 items-center justify-center fill-google-paper transition-colors hover:fill-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-google-paper"
       onClick={handleBackClick}
     >
       <XIcon />

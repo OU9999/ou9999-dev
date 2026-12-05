@@ -1,0 +1,1155 @@
+{
+  "method": "Supplementary deterministic SVG rasterization using React server render and sharp/librsvg, not a substitute for browser or aesthetic review; immutable source PNG alpha as denominator.",
+  "phases": [
+    0,
+    0.05,
+    0.1,
+    0.15,
+    0.25,
+    0.35,
+    0.5,
+    0.65,
+    0.8,
+    0.9,
+    0.94,
+    0.98,
+    0.995,
+    1
+  ],
+  "results": [
+    {
+      "mode": "front",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "e7c629c691c304f71a99baeffb75c0eb6bc8b17d6177859407f3e5ef749e806d",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.003227556662785533,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.2439118370639522,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.694459300989472,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9744999877538449,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "raked-bristles",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.0001370527135308201,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.1639990748507576,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.44544733119804397,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.8067882000566623,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9885658692885366,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "pressure-roll",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0.04609005457616231,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.12222083934277926,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.18242767082126884,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.3671349503700684,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.6200272576828989,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.9036480340404894,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9993153009714068,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "lift-turn",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.007293323552621728,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.08439151113905048,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.30386757893862837,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.5567606244948461,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.9108935889033507,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "dry-skip",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.095501031890551,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.4836199860029054,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.9437586211628497,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9952173119290231,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "grain-catch",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.1932966979328664,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.5031133460681765,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.8778780852711064,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9996851174823156,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "dab-drag",
+      "vertical": false,
+      "width": 1600,
+      "height": 400,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "942e737076f84e5e0e5ec9330d9061c914d28a4f9808d11346f81e16bda366a4",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0.0016850188182582007,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.22851863734514477,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.2294989811372735,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.45302943819330826,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.7020234295869537,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.8177924559863635,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9982193569500577,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "front",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "e7c629c691c304f71a99baeffb75c0eb6bc8b17d6177859407f3e5ef749e806d",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.00001932916787146575,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.0007783002065968512,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.03490116980752549,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.18407342045602168,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.5797812451546124,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.8794424870824585,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 0.9825001623859632,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "raked-bristles",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.0017501016221833892,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.01784527446370726,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.13528094343101635,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.34044057407104755,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.686027211696818,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.8958996496653802,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 0.9909751381852164,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "pressure-roll",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0.006363303496222169,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.01666897149969199,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.03240068788789292,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.12776925687992657,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.34857082018530855,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.7146588166149127,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9132136863080347,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 0.9981918846829179,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "lift-turn",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "6498b5a1d583b435691e2844e7db057e55846bb30fb0f5300ae47b6730c43d85",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0.004049696390631482,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.03733850454052106,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.07905456796952591,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.20185209048355396,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.4303888567609134,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.8273209668565011,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.988180370994305,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 0.9991424711581577,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 0.999666139698025,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 0.999666139698025,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 0.9999135949528347,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "dry-skip",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.00003339388758281684,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.002340374598225698,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.09606889774503519,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.3841395796403622,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.8408653967036697,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9809673174677009,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "grain-catch",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.0005278067627991569,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.013612317656278156,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.15468509694965826,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.39678203403609785,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.7711729295265873,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9489143974537881,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    },
+    {
+      "mode": "dab-drag",
+      "vertical": true,
+      "width": 620,
+      "height": 911,
+      "implementationSha256": "d9eb6e9ba441edb1925c3cfa0665b30be1a4aad0ebd62ee74c60d19c1f0e50ff",
+      "sourceSha256": "1963c336582be10aa89da9bc24bbe7d6ea5d8c11d325e810ad1dbd3446b70fda",
+      "samples": [
+        {
+          "progress": 0,
+          "coverage": 0,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.05,
+          "coverage": 0.00152291842148272,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.1,
+          "coverage": 0.17940859556047253,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.15,
+          "coverage": 0.18641675466938218,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.25,
+          "coverage": 0.3559216398677445,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.35,
+          "coverage": 0.5546669463895838,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.5,
+          "coverage": 0.7054677711007463,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.65,
+          "coverage": 0.9397012726868905,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.8,
+          "coverage": 0.9751639574402106,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.9,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.94,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.98,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 0.995,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        },
+        {
+          "progress": 1,
+          "coverage": 1,
+          "removedSincePrevious": 0
+        }
+      ],
+      "finalPixelsDifferent": 0
+    }
+  ]
+}

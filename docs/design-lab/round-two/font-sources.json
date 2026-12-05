@@ -1,0 +1,25 @@
+{
+  "runtime": "Next/font self-hosted WOFF2; preload:false; fonts requested when rendered content uses each family",
+  "licenses": [
+    {
+      "family": "gowunbatang",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/gowunbatang/OFL.txt",
+      "bytes": 4397
+    },
+    {
+      "family": "blackhansans",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/blackhansans/OFL.txt",
+      "bytes": 4399
+    },
+    {
+      "family": "ibmplexsanskr",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsanskr/OFL.txt",
+      "bytes": 4456
+    },
+    {
+      "family": "nanumpenscript",
+      "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/nanumpenscript/OFL.txt",
+      "bytes": 4534
+    }
+  ]
+}

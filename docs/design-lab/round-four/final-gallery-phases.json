@@ -1,0 +1,110 @@
+[
+  {
+    "target": 0.2,
+    "phase": "0.2000",
+    "panels": [
+      {
+        "mode": "front",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "raked-bristles",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "pressure-roll",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "lift-turn",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "dry-skip",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "grain-catch",
+        "phase": "0.2000"
+      },
+      {
+        "mode": "dab-drag",
+        "phase": "0.2000"
+      }
+    ],
+    "native": "0.2000",
+    "overflow": 0
+  },
+  {
+    "target": 0.4,
+    "phase": "0.4000",
+    "panels": [
+      {
+        "mode": "front",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "raked-bristles",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "pressure-roll",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "lift-turn",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "dry-skip",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "grain-catch",
+        "phase": "0.4000"
+      },
+      {
+        "mode": "dab-drag",
+        "phase": "0.4000"
+      }
+    ],
+    "native": "0.4000",
+    "overflow": 0
+  },
+  {
+    "target": 0.6,
+    "phase": "0.6000",
+    "panels": [
+      {
+        "mode": "front",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "raked-bristles",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "pressure-roll",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "lift-turn",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "dry-skip",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "grain-catch",
+        "phase": "0.6000"
+      },
+      {
+        "mode": "dab-drag",
+        "phase": "0.6000"
+      }
+    ],
+    "native": "0.6000",
+    "overflow": 0
+  }
+]

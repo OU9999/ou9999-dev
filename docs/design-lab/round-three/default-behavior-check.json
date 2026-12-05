@@ -1,0 +1,228 @@
+[
+  {
+    "view": "home",
+    "width": 1440,
+    "sameHeadings": true,
+    "height": 1000,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "Hindsight",
+        "x": 60,
+        "y": 168,
+        "w": 1320,
+        "h": 80,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "72px",
+        "line": "80px"
+      },
+      {
+        "text": "Latest Articles",
+        "x": 60,
+        "y": 466,
+        "w": 125.390625,
+        "h": 30,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "22px",
+        "line": "30px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  },
+  {
+    "view": "about",
+    "width": 1440,
+    "sameHeadings": true,
+    "height": 1000,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "About",
+        "x": 180,
+        "y": 208,
+        "w": 71.3359375,
+        "h": 24,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "16px",
+        "line": "24px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  },
+  {
+    "view": "reading",
+    "width": 1440,
+    "sameHeadings": true,
+    "height": 1000,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "겁쟁이의 용기",
+        "x": 232,
+        "y": 208,
+        "w": 900,
+        "h": 56,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "44px",
+        "line": "56px"
+      },
+      {
+        "text": "개발 뒤에 미뤄 둔 일",
+        "x": 408,
+        "y": 1089,
+        "w": 624,
+        "h": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "30px",
+        "line": "42px"
+      },
+      {
+        "text": "기다리던 자리를 먼저 만들었다",
+        "x": 408,
+        "y": 2250,
+        "w": 624,
+        "h": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "30px",
+        "line": "42px"
+      },
+      {
+        "text": "준비하지 않은 행동",
+        "x": 408,
+        "y": 3353,
+        "w": 624,
+        "h": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "30px",
+        "line": "42px"
+      },
+      {
+        "text": "안 하던 짓의 기억",
+        "x": 408,
+        "y": 4304,
+        "w": 624,
+        "h": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "30px",
+        "line": "42px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  },
+  {
+    "view": "home",
+    "width": 390,
+    "sameHeadings": true,
+    "height": 844,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "Hindsight",
+        "x": 24,
+        "y": 136,
+        "w": 342,
+        "h": 52,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "48px",
+        "line": "52px"
+      },
+      {
+        "text": "Latest Articles",
+        "x": 24,
+        "y": 364,
+        "w": 102.59375,
+        "h": 26,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "18px",
+        "line": "26px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  },
+  {
+    "view": "about",
+    "width": 390,
+    "sameHeadings": true,
+    "height": 844,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "About",
+        "x": 24,
+        "y": 160,
+        "w": 71.3359375,
+        "h": 24,
+        "font": "\"Cormorant Garamond\", serif, maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "16px",
+        "line": "24px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  },
+  {
+    "view": "reading",
+    "width": 390,
+    "sameHeadings": true,
+    "height": 844,
+    "overflow": 0,
+    "headings": [
+      {
+        "text": "겁쟁이의 용기",
+        "x": 24,
+        "y": 180,
+        "w": 342,
+        "h": 42,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "32px",
+        "line": "42px"
+      },
+      {
+        "text": "개발 뒤에 미뤄 둔 일",
+        "x": 24,
+        "y": 664.375,
+        "w": 342,
+        "h": 36,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "26px",
+        "line": "36px"
+      },
+      {
+        "text": "기다리던 자리를 먼저 만들었다",
+        "x": 24,
+        "y": 1884.75,
+        "w": 342,
+        "h": 72,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "26px",
+        "line": "36px"
+      },
+      {
+        "text": "준비하지 않은 행동",
+        "x": 24,
+        "y": 3085.125,
+        "w": 342,
+        "h": 36,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "26px",
+        "line": "36px"
+      },
+      {
+        "text": "안 하던 짓의 기억",
+        "x": 24,
+        "y": 3885.5,
+        "w": 342,
+        "h": 36,
+        "font": "maruBuri, \"maruBuri Fallback\", serif, serif",
+        "size": "26px",
+        "line": "36px"
+      }
+    ],
+    "inert": 0,
+    "locked": false
+  }
+]

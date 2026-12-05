@@ -8,8 +8,8 @@ const BlockQuote = ({ children, className, ...props }: BlockQuoteProps) => {
     <blockquote
       {...props}
       className={cn(
-        "not-prose my-10 rounded-r-sm border-l-[3px] border-google-paper/42 bg-mineral-frame px-5 py-5 text-[15px] font-normal leading-6 text-google-paper/90 md:my-12 md:px-6 md:py-6 md:text-[17px] md:leading-[27px] [&>p]:my-0 [&>p+p]:mt-4",
-        className,
+        "not-prose my-10 border-l border-google-paper/28 pl-4 font-sans text-base font-normal leading-7 text-google-paper/90 md:my-12 md:pl-5 md:text-[17px] md:leading-[30px] [&>p]:my-0 [&>p+p]:mt-4",
+        className
       )}
     >
       {children}

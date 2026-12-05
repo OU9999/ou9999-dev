@@ -11,7 +11,11 @@
     "build": "pnpm generate && next build && node src/scripts/remove-test-output.mjs",
     "start": "next start",
     "lint": "eslint .",
-    "generate": "node src/scripts/generate-base64.mjs"
+    "generate": "node src/scripts/generate-base64.mjs",
+    "design:ab:start": "node src/scripts/design-ab/start.mjs",
+    "design:ab:prepare": "node src/scripts/design-ab/prepare.mjs",
+    "design:ab:freeze-b": "node src/scripts/design-ab/freeze-b.mjs",
+    "design:ab:smoke": "node src/scripts/design-ab/smoke.mjs"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",

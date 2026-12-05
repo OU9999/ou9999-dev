@@ -4,5 +4,16 @@
   "devCommand": "pnpm dev",
   "git": {
     "deploymentEnabled": false
-  }
+  },
+  "headers": [
+    {
+      "source": "/styles/giscus-mineral.css",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://giscus.app"
+        }
+      ]
+    }
+  ]
 }

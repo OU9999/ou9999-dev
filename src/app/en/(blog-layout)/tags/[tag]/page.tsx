@@ -52,17 +52,17 @@ const TagPage = async ({ params }: ITagPageProps) => {
         locale="en"
         main
       />
-      <section className="w-full bg-transparent px-6 py-16 text-google-paper">
+      <section className="w-full bg-transparent px-6 pb-12 pt-6 text-google-paper md:pb-16 md:pt-8">
         <div className="mx-auto w-full max-w-[1320px]">
-          <div className="mb-14 flex flex-col gap-3 md:mb-20 md:flex-row md:items-end md:justify-between">
-            <h2 className="text-4xl font-normal leading-tight text-current md:text-[64px] md:leading-[67px]">
+          <div className="mb-6 flex items-baseline justify-between gap-4 md:mb-8">
+            <h2 className="font-brand text-lg font-normal leading-[26px] text-current md:text-[22px] md:leading-[30px]">
               {t("heading")}
             </h2>
-            <p className="text-sm text-current md:text-base">
+            <p className="font-sans text-sm leading-[22px] text-google-muted">
               {t("postCount", { count: posts.length })}
             </p>
           </div>
-          <div className="grid w-full grid-cols-1 gap-x-6 gap-y-20 md:grid-cols-2 xl:grid-cols-3">
+          <div className="grid w-full grid-cols-1 gap-x-6 gap-y-12 md:grid-cols-2 md:gap-x-8 md:gap-y-16 xl:grid-cols-3">
             {posts.map((post) => (
               <PostBox
                 key={"post" + post._id}

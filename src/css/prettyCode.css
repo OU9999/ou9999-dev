@@ -53,6 +53,9 @@
 
 .prose :not(pre) > code {
   @apply rounded border border-google-paper/14 bg-google-paper/5 px-1 py-0.5 align-middle text-sm font-normal;
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
 }
 
 figcaption[data-rehype-pretty-code-title] {

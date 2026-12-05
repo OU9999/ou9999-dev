@@ -1,0 +1,26 @@
+{
+  "baselineFiles": 369,
+  "changed": [
+    "docs/design-lab/README.md",
+    "docs/design-lab/round-two/README.md",
+    "docs/design-lab/round-two/reset.md",
+    "docs/design-lab/round-two/visual-review.md",
+    "src/components/design-lab/lab-isolation.ts",
+    "DESIGN.md",
+    "src/app/(ko)/(blog-layout)/p/[title]/page.tsx",
+    "src/components/content-header/content-header-motion.tsx",
+    "src/components/content-header/content-header.tsx",
+    "src/components/main-section/about-copy-motion.tsx",
+    "src/components/main-section/about-me.tsx",
+    "src/components/main-section/home-page-content.tsx",
+    "src/components/nav/header/header-nav-link.tsx",
+    "src/components/nav/site-header.tsx"
+  ],
+  "missing": [],
+  "originalAssetChanges": [],
+  "brokenDocLinks": [],
+  "export": {
+    "testDirectory": false,
+    "htmlFiles": 36
+  }
+}

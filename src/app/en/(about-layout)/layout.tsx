@@ -6,7 +6,7 @@ interface AboutLayoutProps {
 
 const AboutLayout = ({ children }: AboutLayoutProps) => {
   return (
-    <div className="relative h-auto min-h-dvh w-dvw overflow-x-hidden">
+    <div className="relative w-full">
       {children}
     </div>
   );
